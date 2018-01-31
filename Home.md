@@ -1,1 +1,1 @@
-Welcome to the authenticator wiki!
+[Authenticator key dump](Authenticator-key-dump)
